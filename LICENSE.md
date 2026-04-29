@@ -1,4 +1,4 @@
-
+vip Script for ink game is the best ink game Script, featuring unlimited stamina and teleport. Safe and powerful for all your needs.
 
 
 
